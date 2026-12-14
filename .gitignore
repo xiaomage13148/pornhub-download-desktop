@@ -1,0 +1,15 @@
+.idea/
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+release/
+.tools/
+*.exe
+*.zip
+*.part
+*.log
+*.sqlite*
+*cookie*.txt
+*.conf
+.env*

@@ -1,10 +1,14 @@
 # pornhub-download-desktop
 
+[下载 Windows x64 最新版](https://github.com/xiaomage13148/pornhub-download-desktop/releases/latest) · [更新记录](CHANGELOG.md) · [使用说明](docs/使用说明.md)
+
 在 Windows 上按作者批量保存视频。输入 Pornhub 作者主页链接，预览列表后勾选要保存的条目。程序会按作者分目录保存，识别已有文件，并将下载记录导出为 CSV 和 JSON。
 
 仅下载你有权保存的内容，并遵守网站服务条款。
 
 ## 安装与启动
+
+打开[发布页面](https://github.com/xiaomage13148/pornhub-download-desktop/releases/latest)，在 **Assets** 中选择安装包或便携包。需要校验文件时，一并下载 `SHA256SUMS.txt`。
 
 需要 **Windows x64** 和 **WebView2 运行时**。使用打包好的版本无需安装 Node.js 或 Rust。当前构建未签名，请仅运行来源可信的文件。
 

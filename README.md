@@ -85,7 +85,7 @@
 
 项目使用 Tauri 2、Rust、Vue 3 和 SQLite。准备好 Node.js 22、Corepack 或 pnpm 10、Rust MSVC、Visual Studio C++ Build Tools 和 Windows SDK 后，在项目根目录双击 `start.bat`。缺少便携版时会自动构建，首次构建需要联网。
 
-修改代码后用 `rebuild.bat` 重新编译并启动。用 `package.bat` 在 `release/` 生成安装包和便携 ZIP。开发模式、测试和打包细节见[开发说明](docs/开发说明.md)。
+修改代码后用 `rebuild.bat` 重新编译并启动。用 `package.bat` 在 `release/` 生成安装包和便携 ZIP。更多信息见[开发说明](docs/开发说明.md)和 [GitHub Actions 自动打包与发布](docs/开发说明.md#github-actions-自动打包与发布)。
 
 ## 开源许可
 
